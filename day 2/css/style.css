@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    flex-direction:column ;
+    min-height: 100vh;
+    background-color:lightcyan;
+}
+main{
+    flex: 1;
+}
+.navbar{
+
+    background-color: #1d3550 !important;
+}
+footer{
+    background-color: #1d3550 !important;
+}
